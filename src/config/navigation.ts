@@ -27,6 +27,7 @@ export const navGroups = [
       { label: "Home", href: "/" },
       { label: "Projects", href: "/projects" },
       { label: "Experience", href: "/experience" },
+      { label: "Activities", href: "/activities" },
       { label: "Tech Tree", href: "/tech-tree" },
     ],
   },
